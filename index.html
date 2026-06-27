@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Alex Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Home icon and Skill logos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header id="home">
+    <div class="logo">
+      <!-- Task 1: Name instead of Jane Doe -->
+      <h1>Alex Developer</h1>
+    </div>
+    <nav>
+      <ul>
+        <!-- Task 1: Nav Bar items including a working Home icon -->
+        <li><a href="#home" title="Home"><i class="fas fa-home"></i></a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Project Details</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#recommendations">Recommendations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="profile-section">
+      <div class="profile-text">
+        <!-- Task 1: Unique About Me section -->
+        <h2>About Me</h2>
+        <h3 class="profile-name">Alex Developer</h3>
+        <p>Welcome to my portfolio! I'm Alex, a passionate software engineer specializing in building dynamic and
+          responsive web applications. I love transforming complex problems into simple, beautiful, and intuitive
+          designs. My focus is on writing clean, scalable code and continuously learning new technologies to deliver
+          outstanding digital experiences.</p>
+      </div>
+      <div class="profile-image">
+        <!-- Placeholder for personalized profile image -->
+        <img
+          src="https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+          alt="Alex Developer">
+      </div>
+    </section>
+
+    <section id="skills">
+      <!-- Task 1: Three new skills added with logos -->
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <!-- Skill 1 -->
+        <div class="skill">
+          <i class="fab fa-html5 skill-logo" style="color: #E34F26;"></i>
+          <span>HTML5</span>
+        </div>
+        <!-- Skill 2 -->
+        <div class="skill">
+          <i class="fab fa-css3-alt skill-logo" style="color: #1572B6;"></i>
+          <span>CSS3</span>
+        </div>
+        <!-- Skill 3 (New) -->
+        <div class="skill">
+          <i class="fab fa-js skill-logo" style="color: #F7DF1E;"></i>
+          <span>JavaScript</span>
+        </div>
+        <!-- Skill 4 (New) -->
+        <div class="skill">
+          <i class="fab fa-react skill-logo" style="color: #61DAFB;"></i>
+          <span>React</span>
+        </div>
+        <!-- Skill 5 (New) -->
+        <div class="skill">
+          <i class="fab fa-node-js skill-logo" style="color: #339933;"></i>
+          <span>Node.js</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <!-- Task 1: Three new projects with appropriate headings -->
+      <h2>Project Details</h2>
+      <div class="projects-container">
+        <div class="project">
+          <h3>E-Commerce Platform</h3>
+          <p>A full-featured online store with Stripe payment gateway integration, user authentication, and a scalable
+            Node.js backend.</p>
+        </div>
+        <div class="project">
+          <h3>Task Management Dashboard</h3>
+          <p>A collaborative Kanban-style project management tool featuring real-time WebSocket updates and
+            drag-and-drop functionality.</p>
+        </div>
+        <div class="project">
+          <h3>AI Weather Predictor</h3>
+          <p>A dynamic React application using third-party APIs and machine learning models to provide accurate
+            forecasts and weather alerts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recommendations">
+      <!-- Task 1: Three new recommendations -->
+      <h2>Recommendations</h2>
+      <div id="recommendations-list">
+        <div class="recommendation">
+          <p>"Alex is an exceptional developer who consistently delivers high-quality, bug-free code. Their
+            problem-solving skills make them a true asset."</p>
+          <h4>- Sarah Johnson, Tech Lead</h4>
+        </div>
+        <div class="recommendation">
+          <p>"I had the pleasure of working with Alex on several complex features. They have a great eye for detail and
+            excel at frontend architecture."</p>
+          <h4>- Michael Chen, Product Manager</h4>
+        </div>
+        <div class="recommendation">
+          <p>"Alex's ability to grasp complex concepts quickly and implement them flawlessly is remarkable. A fantastic
+            collaborator and communicator."</p>
+          <h4>- Emily Rodriguez, Senior Engineer</h4>
+        </div>
+      </div>
+
+      <div class="add-recommendation">
+        <h3>Leave a Recommendation</h3>
+        <form id="recommendation-form">
+          <input type="text" id="rec-name" placeholder="Your Name" required>
+          <textarea id="rec-message" placeholder="Your Recommendation" required></textarea>
+          <button type="submit">Submit Recommendation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="popup" class="popup hidden">
+    <div class="popup-content">
+      <i class="fas fa-check-circle popup-icon"></i>
+      <h3>Thank You!</h3>
+      <p>Your recommendation has been successfully submitted.</p>
+      <button id="close-popup">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
